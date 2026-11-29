@@ -1,5 +1,12 @@
 # Agent Harness Best Practices
 
+> **This repo has moved.** The plugin now lives in [`plugins/agent-harness/`](https://github.com/blixxurd/fidget-plugins/tree/main/plugins/agent-harness) of [blixxurd/fidget-plugins](https://github.com/blixxurd/fidget-plugins), with its full history, and this repo is archived. Install it from fidget.io:
+>
+> ```
+> /plugin marketplace add https://fidget.io/marketplace.json
+> /plugin install agent-harness@fidget
+> ```
+
 Research, code samples, and a master guide on building **agent harnesses** — the
 runtime/agentic loop that wraps an LLM and turns it into an autonomous agent.
 Language-agnostic principles with the **Claude Agent SDK** as the concrete reference;
